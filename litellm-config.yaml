@@ -1,0 +1,10 @@
+model_list:
+  - model_name: api-model
+    litellm_params:
+      model: groq/llama-3.3-70b-versatile
+      api_key: "os.environ/GROQ_API_KEY"
+
+  - model_name: local-model
+    litellm_params:
+      model: ollama/mistral
+      api_base: "http://ollama:11434"
